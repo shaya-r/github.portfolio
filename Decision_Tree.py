@@ -26,7 +26,7 @@ graph.render("tree", view=True)
 
 print("Feature importances:")
 print(tree.feature_importances_)
-# In[61]:
+
 def plot_feature_importances_cancer(model):
     n_features = cancer.data.shape[1]
     plt.barh(np.arange(n_features), model.feature_importances_, align='center')
